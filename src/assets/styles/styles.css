@@ -1,0 +1,37 @@
+@import url(./index.css);
+@import url(./lomos.css);
+@import url(./general.css);
+@import url(./hamburguesas.css);
+@import url(./empanadas.css);
+@import url(./fritas.css);
+@import url(./bebidas.css);
+@import url(./contacto.css);
+
+main {
+    /* 1. Usar la ruta absoluta del archivo */
+    background-image: url("/assets/img/back2.jpg");
+    background-size: 350px; 
+    
+    /* 2. Permite que la imagen se repita */
+    background-repeat: repeat;
+
+    
+    /* 3. Asegura que el color de fondo original no tape la imagen */
+    background-color: transparent !important; 
+    
+    /* 4. Opcional: añade un poco de espacio si es necesario */
+    padding-bottom: 20px; 
+}
+.bg-secondary {
+    /* ¡Hacemos el fondo transparente! */
+    background-color: transparent !important; 
+}
+.space-grotesk-700 {
+    margin-top: 0 !important; /* Elimina el margen superior */
+    margin-bottom: 0 !important; /* Opcional: elimina el margen inferior para pegar al <main> */
+    padding-top: 0 !important;  /* Garantiza que no haya padding */
+}
+.hero-section ul, article h2 {
+    margin: 0
+}
+

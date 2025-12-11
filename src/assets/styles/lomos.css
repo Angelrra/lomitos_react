@@ -1,0 +1,147 @@
+div.card{
+    transform: scale(0.9);
+    transition: all 0.7s ease-in;
+}
+
+div.card:hover{
+    transform: scale(1);
+    box-shadow: 5px 5px 7px black;
+}
+
+.card-title{
+    transition: all 0.7s ease;
+    text-align: center;
+    padding: 0px;
+    margin:0px;
+    margin-bottom: 10px;
+    text-decoration: underline;
+    
+}
+
+div.card:hover > .card-body > .card-title{
+    text-decoration: underline;
+}
+
+h3 {
+  text-align: center;
+  color: white;
+  background-color: rgb(193 106 94 / 88%);
+}
+
+a{         
+    color: white;
+    text-decoration: none;
+}
+
+.card {
+  position: relative;
+  box-shadow: 5px 5px 7px #dfdede;
+}
+
+.card-price {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: red;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 14px;
+  z-index: 10;
+}
+article.container-xl {
+  flex-wrap: wrap; /* permite que bajen si no entran */
+  gap: 20px;       /* espacio entre cards */
+  margin-left: 20px;
+}
+
+.card {
+  flex: 1 1 calc(100% - 40px); /* por defecto ocupa todo */
+  max-width: 100%;
+}
+
+@media (min-width: 576px) {
+  .card {
+    flex: 1 1 calc(50% - 40px); /* 2 por fila en celulares grandes */
+    max-width: 48%;
+  }
+}
+
+@media (min-width: 992px) {
+  .card {
+    flex: 1 1 calc(25% - 40px); /* 4 por fila en PC */
+    max-width: 23%;
+  }
+}
+
+/* 🔹 Footer responsivo */
+.footer-wrapper {
+  flex-direction: column;
+  text-align: center;
+  gap: 20px;
+}
+
+@media (min-width: 768px) {
+  .footer-wrapper {
+    flex-direction: row; /* en tablet/PC vuelve horizontal */
+    justify-content: space-between;
+    text-align: left;
+  }
+}
+.card{
+  align-items: center;
+  padding: 0px;
+  margin: 0px;
+  gap: 0px;
+}
+
+.card-img-top{
+  height: 250px;
+  width: 100%;
+  align-self: center;
+}
+.card-body{
+  width: 100%;
+  background-color: rgb(168, 219, 182);
+  align-items: center;
+}
+
+/* Estilo general para todos los cards */
+.custom-card {
+  width: 18rem;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+  overflow: hidden;
+  margin: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Precio destacado */
+.custom-card .card-price {
+  background: #28a745; /* verde */
+  color: white;
+  font-weight: bold;
+  padding: 8px;
+  text-align: center;
+}
+
+/* Imagen siempre ajustada */
+.custom-card img {
+  height: 180px;
+  object-fit: cover;
+}
+
+/* Cuerpo flexible */
+.custom-card .card-body {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+/* Botón centrado y abajo */
+.custom-card .btn {
+  margin-top: auto;
+  align-self: center;
+}

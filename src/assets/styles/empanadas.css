@@ -1,0 +1,129 @@
+div.card{
+    transform: scale(0.9);
+    transition: all 0.7s ease-in;
+}
+
+div.card:hover{
+    transform: scale(1);
+    box-shadow: 5px 5px 7px black;
+}
+
+.card-title{
+    transition: all 0.7s ease;
+    text-align: center;
+}
+
+div.card:hover > .card-body > .card-title{
+    text-decoration: underline;
+}
+
+h3 {
+  text-align: center;
+  color: white;
+  background-color: rgb(193 106 94 / 88%);
+}
+
+a{         
+    color: rgb(56, 33, 33);
+    text-decoration: none;
+}
+
+.card {
+  position: relative;
+}
+
+.card-price {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: red;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 14px;
+  z-index: 10;
+  animation: shineBounce 4s infinite;
+}
+
+  /* Animación combinada */
+  
+
+
+/* Brillo + Rebote */
+@keyframes shineBounce {
+  0% {
+    transform: translateY(0) scale(1);
+    box-shadow: 0 0 5px rgba(255,255,255,0.3);
+  }
+  20% {
+    transform: translateY(-8px) scale(1.1);
+    box-shadow: 0 0 20px rgba(255,255,255,0.8);
+  }
+  40% {
+    transform: translateY(0) scale(1);
+    box-shadow: 0 0 5px rgba(255,255,255,0.3);
+  }
+  60% {
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.812);
+  }
+  80% {
+    transform: translateY(0) scale(1);
+    box-shadow: 0 0 5px rgba(255,255,255,0.3);
+  }
+  100% {
+    transform: translateY(0) scale(1);
+    box-shadow: 0 0 5px rgba(255,255,255,0.3);
+  }
+}
+
+
+
+
+/* Cards responsivas */
+article.container-xl {
+  flex-wrap: wrap; /* permite que bajen si no entran */
+  gap: 10px;       /* espacio entre cards */
+}
+
+.card {
+  flex: 1 1 calc(100% - 40px); /* por defecto ocupa todo */
+  max-width: 100%;
+}
+
+@media (min-width: 576px) {
+  .card {
+    flex: 1 1 calc(50% - 40px); /* 2 por fila en celulares grandes */
+    max-width: 48%;
+  }
+}
+
+@media (min-width: 992px) {
+  .card {
+    flex: 1 1 calc(25% - 40px); /* 4 por fila en PC */
+    max-width: 23%;
+  }
+}
+
+/* 🔹 Footer responsivo */
+.footer-wrapper {
+  flex-direction: column;
+  text-align: center;
+  gap: 20px;
+}
+
+@media (min-width: 768px) {
+  .footer-wrapper {
+    flex-direction: row; /* en tablet/PC vuelve horizontal */
+    justify-content: space-between;
+    text-align: left;
+  }
+}
+.card-text {
+  font-size: 15px;
+  line-height: 1.6;   /* más aire entre líneas */
+  color: #444;        /* gris suave, menos agresivo que negro */
+  margin-bottom: 15px;
+  text-align: center;
+}
